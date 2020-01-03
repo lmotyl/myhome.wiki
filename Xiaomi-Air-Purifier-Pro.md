@@ -1,0 +1,1 @@
+Z uwagi na kompletnie niewystarczającą i nieprzyjazną użytkownikowi funkcjonalność home-assitant, spróbuję stworzyć alternatywną apkę, która uczyni "automatyzację" oczyszczaczy xiaomi dużo bardziej użyteczną.
