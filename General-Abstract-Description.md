@@ -1,10 +1,15 @@
 Definicje:
 Aplikacja - właściwy skrypt realizujący zadanie sterowania trybem manualnym oczyszczacza.
 Oczyszczacz (purifier) - urządzenie oczyszczające powietrze.
+
 **Wartość zanieczyszczenia (pollution Rate)** - wynik zwracany przez sensor oczyszczacza, ilość pyłków 2.5pm liczonych w ug / m^3
+
 **Średnia wartość zanieczyszczenia (avgPollutionRate)** - średnia wartość zanieczyszczenia, wyliczana na podstawie pomiarów z ostatnich np. 60 sekund.
+
 **Trend** - porównanie 2 średnich: poprzedniej (przed ponownym odczytem) i aktualnej (po odczycie w danej chwili), jeśli nowa średnia jest większa lub równa, trend jest rosnący, jeśli mniejsza: trend malejący
+
 **Wydajność oczyszczacza, lub poziom obrotów wentylatora (speed level)** - prędkość/wydajność oczyszczania oczyszczacza, dla różnych modeli oczyszczaczy, definicje prędkości, zakres, liczba stopni - może się różnić
+
 **Scenariusz automatyki** - składa się z 2 list elementów: jedna dla trendu rosnącego (increasing), druga dla malejącego (decreasing). Element listy zawiera wartość zanieczyszczenia, poziom wydajności oczyszczacza, która może zawierać predefiniowane wartości jak (quiet, low, medium, high, very-high, max). Dla listy "increasing" wartość pollutionRate, oznacza "powyżej tej wartości", dla listy "decreasing" "poniżej tej wartości".
 
 ### Scenariusz Automatyki
